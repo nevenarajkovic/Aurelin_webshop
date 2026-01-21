@@ -1,0 +1,89 @@
+* {
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+}
+body {
+	width: 100%;
+	height: 100vh;
+	background-image: url("../pictures/logo.jpg");
+	background-size: cover;
+	background-attachment: fixed;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+.header_top {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	padding: 10px 20px;
+}
+.main_nav {
+	display: grid;
+	grid-template-columns: repeat(4, auto);
+	justify-content: center;
+	gap: 20px;
+	padding: 10px 0;
+}
+.dropbtn {
+	background-color: #4ff0aa;
+	color: rgb(196, 35, 121);
+	padding: 16px;
+	font-size: 16px;
+
+	cursor: pointer;
+}
+
+.dropdown {
+	position: relative;
+	display: inline-block;
+}
+
+.dropdown-content {
+	display: none;
+	position: absolute;
+	background-color: #f9f9f9;
+	min-width: 160px;
+}
+
+.dropdown-content a {
+	color: black;
+	padding: 12px 16px;
+	text-decoration: none;
+	display: block;
+}
+
+.dropdown-content a:hover {
+	background-color: #c07575;
+}
+
+.dropdown:hover .dropdown-content {
+	display: block;
+}
+
+.dropdown:hover .dropbtn {
+	background-color: #3e8e41;
+}
+
+@media (max-width: 768px) {
+	body {
+		background-size: contain;
+		background-attachment: scroll;
+	}
+	.main_nav {
+		grid-template-columns: 1fr; /* Sve stavke u jednoj koloni */
+		justify-content: flex-start; /* Poravnanje ulevo */
+		padding-left: 20px; /* Razmak od leve ivice */
+	}
+
+	.dropbtn {
+		width: 100%; /* Dugmad zauzimaju celokupnu širinu na mobilnim uređajima */
+		text-align: left; /* Tekst poravnat ulevo */
+	}
+}
+
+@media (max-width: 480px) {
+	body {
+		background-size: 150%;
+		background-position: top;
+	}
+}
